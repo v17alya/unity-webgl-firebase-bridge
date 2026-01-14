@@ -1,0 +1,23 @@
+{
+  "name": "com.gamenator.firebase-webgl",
+  "displayName": "Gamenator Firebase WebGL",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "description": "WebGL bindings for Firebase Auth, Firestore, Realtime Database, Storage, and Functions.",
+  "author": {
+    "name": "Vitalii Novosad",
+    "url": "https://github.com/v17alya"
+  },
+  "license": "MIT",
+  "dependencies": {
+  },
+  "keywords": [
+    "firebase",
+    "webgl",
+    "auth",
+    "firestore",
+    "database",
+    "storage",
+    "unity"
+  ]
+}

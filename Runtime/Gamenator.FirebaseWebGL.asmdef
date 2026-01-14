@@ -1,0 +1,14 @@
+{
+  "name": "Gamenator.FirebaseWebGL",
+  "rootNamespace": "Gamenator.FirebaseWebGL",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
